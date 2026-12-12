@@ -474,6 +474,14 @@ section{content-visibility:auto;contain-intrinsic-size:auto 900px}
   body::before,.blob,.hero::before,.marquee-track,.orbit-ring,.orbit-core,.avatar{animation:none!important}
 }
 </style>
+
+<style id="v5-seam-fix">
+section::before{
+  mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);
+}
+header{background:rgba(4,5,14,.78)}
+</style>
 </head>
 <body>
 <div id="progress"></div><div id="glow"></div><div id="grain"></div>
